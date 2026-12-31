@@ -499,6 +499,7 @@ These projects support several agents or are independent of any one agent. Each 
 
 ### Universal MCP Servers
 
+- **[AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata)** — Remote MCP server for Korean listed stocks: prior-day settled closing prices, DART filing receipt times and earnings; no API key. `Stars: 6` · `Type: MCP Server` · `Agents: Any MCP client` · `Official`
 - **[AWS MCP Servers](https://github.com/awslabs/mcp)** — Suite of specialized servers for AWS services and documentation. `Stars: 10.1k` · `Type: MCP Server` · `Agents: Any MCP client` · `Official`
 - **[basic-memory](https://github.com/basicmachines-co/basic-memory)** — Stores persistent knowledge as Markdown files. `Stars: 5.1k` · `Type: MCP Server` · `Agents: Any MCP client`
 - **[chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — Controls and inspects a live Chrome browser for debugging and performance work. `Stars: 64.8k` · `Type: MCP Server` · `Agents: Any MCP client` · `Official`
